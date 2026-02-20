@@ -1,0 +1,22 @@
+export const zones=[
+"Area 51",
+"Moon Base",
+"Tesla Factory",
+"Tokyo Neon District",
+"Dubai Skyline",
+"Las Vegas Strip",
+"Silicon Valley",
+"Wall Street",
+"SpaceX Launch Site",
+"Neuralink Lab",
+"Dominos HQ",
+"Amazon Warehouse",
+"Googleplex",
+"Apple Park",
+"Seoul Cyber City",
+"Singapore Marina",
+"Paris Night City",
+"London Underground",
+"Berlin Techno Sector",
+"Alien Capital Planet"
+];

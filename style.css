@@ -1,0 +1,72 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    font-family:monospace;
+    background:black;
+}
+
+/* ===== CINEMATIC BACKGROUND ===== */
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:url("assets/alien-bg.png") center/cover no-repeat;
+    filter: blur(18px) brightness(0.35) saturate(1.4);
+    transform: scale(1.2);
+    z-index:-2;
+}
+
+/* purple nebula overlay */
+body::after{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+        radial-gradient(circle at 50% 40%, rgba(124,58,237,0.35), transparent 60%),
+        radial-gradient(circle at 20% 70%, rgba(34,211,238,0.25), transparent 60%);
+    animation: nebulaMove 18s linear infinite;
+    z-index:-1;
+}
+
+@keyframes nebulaMove{
+    0%{ transform:translateY(0px); }
+    50%{ transform:translateY(-40px); }
+    100%{ transform:translateY(0px); }
+}
+
+/* ===== GAME FRAME ===== */
+
+.game-wrapper{
+    position:relative;
+}
+
+.arcade-frame{
+    padding:22px;
+    border-radius:22px;
+    background:linear-gradient(145deg,#2a1155,#090020);
+    box-shadow:
+        0 0 40px #7c3aed,
+        0 0 80px rgba(124,58,237,0.6),
+        inset 0 0 50px rgba(0,0,0,0.7);
+}
+
+canvas{
+    width:960px;
+    height:320px;
+    image-rendering:pixelated;
+    border-radius:12px;
+    background:transparent;
+    box-shadow:
+        0 0 25px #22d3ee,
+        0 0 70px rgba(34,211,238,0.5) inset;
+}
